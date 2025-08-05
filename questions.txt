@@ -1,0 +1,21 @@
+Q1. Difference between dataclass and normal class?
+Q2. Explore Flat, HNSW, IVF index technique for vectorDB
+Q3. How Indexing is done after chunking for the splitted single document?
+Q4. Read different chunkings techniques.
+Q5. Read Reranking technique
+Q6. Read different retriever
+Q7 Cache in RAG
+Q8. Memory in RAG
+
+
+
+
+To Do:
+1. LLM
+2. Embedding
+3. VectorStore/VectorDB
+4. Create RAG pipeline
+
+
+
+Plant Admin -> will decide approver
